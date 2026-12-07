@@ -1,0 +1,119 @@
+{
+ "1": {
+  "stop": {
+   "openings_per_yr": 0.1686226855022831,
+   "vent_m3_per_yr": 20.12608204704979,
+   "open_h_per_yr": 0.22900637284086803
+  },
+  "demand": {
+   "openings_per_yr": 6.335000000000001,
+   "vent_m3_per_yr": 705.1314435078609,
+   "open_h_per_yr": 27.42881268844218
+  },
+  "foam": {
+   "openings_per_yr": 0.54,
+   "vent_m3_per_yr": 62.62482060755485,
+   "open_h_per_yr": 1.5167618784833838
+  },
+  "block": {
+   "openings_per_yr": 0.7999999999999999,
+   "vent_m3_per_yr": 97.11167104557634,
+   "open_h_per_yr": 2.2505805698716577
+  },
+  "wv": {
+   "openings_per_yr": 0.0027905251141552515,
+   "vent_m3_per_yr": 0.021594583931597404,
+   "open_h_per_yr": 0.2152648401826484
+  },
+  "total": {
+   "openings_per_yr": 7.84641321061644,
+   "vent_m3_per_yr": 885.0156117919735,
+   "open_h_per_yr": 31.640426349820736,
+   "ch4_kg_per_yr": 389.18851181340904,
+   "P_at_least_one_per_yr": 0.9996088475634343,
+   "chatter_cycles_per_yr": 4366.378836275261,
+   "pv_stuck_overpressure_per_yr": 0.009676503626997698,
+   "pv_fouled_overpressure_per_yr": 0.06,
+   "reseat_fail_per_yr": 0.0,
+   "reseat_leak_m3_per_yr": 0.0
+  }
+ },
+ "2": {
+  "stop": {
+   "openings_per_yr": 0.1565990011415525,
+   "vent_m3_per_yr": 18.25987916047188,
+   "open_h_per_yr": 0.2071649170016155
+  },
+  "demand": {
+   "openings_per_yr": 6.305000000000001,
+   "vent_m3_per_yr": 631.1832217658368,
+   "open_h_per_yr": 24.42309337253808
+  },
+  "foam": {
+   "openings_per_yr": 0.54,
+   "vent_m3_per_yr": 60.59474541958492,
+   "open_h_per_yr": 1.4643808981465578
+  },
+  "block": {
+   "openings_per_yr": 0.7999999999999999,
+   "vent_m3_per_yr": 94.10415224858386,
+   "open_h_per_yr": 2.1767301122883143
+  },
+  "wv": {
+   "openings_per_yr": 0.00046746575342465754,
+   "vent_m3_per_yr": 0.0019792838940846155,
+   "open_h_per_yr": 0.028858447488584474
+  },
+  "total": {
+   "openings_per_yr": 7.802066466894979,
+   "vent_m3_per_yr": 804.1439778783715,
+   "open_h_per_yr": 28.30022774746315,
+   "ch4_kg_per_yr": 353.3374201600691,
+   "P_at_least_one_per_yr": 0.9995911108505496,
+   "chatter_cycles_per_yr": 3905.431429149915,
+   "pv_stuck_overpressure_per_yr": 0.009654389573341369,
+   "pv_fouled_overpressure_per_yr": 0.06,
+   "reseat_fail_per_yr": 0.0,
+   "reseat_leak_m3_per_yr": 0.0
+  }
+ },
+ "3": {
+  "stop": {
+   "openings_per_yr": 0.14363086757990867,
+   "vent_m3_per_yr": 16.53818234882829,
+   "open_h_per_yr": 0.18720375252871724
+  },
+  "demand": {
+   "openings_per_yr": 6.265000000000001,
+   "vent_m3_per_yr": 557.6647729947437,
+   "open_h_per_yr": 21.451219679576628
+  },
+  "foam": {
+   "openings_per_yr": 0.5260191780821918,
+   "vent_m3_per_yr": 58.570341693628336,
+   "open_h_per_yr": 1.4122671711519288
+  },
+  "block": {
+   "openings_per_yr": 0.7844657534246575,
+   "vent_m3_per_yr": 91.10293507605066,
+   "open_h_per_yr": 2.1031766028629675
+  },
+  "wv": {
+   "openings_per_yr": 0.0,
+   "vent_m3_per_yr": 0.0,
+   "open_h_per_yr": 0.0
+  },
+  "total": {
+   "openings_per_yr": 7.71911579908676,
+   "vent_m3_per_yr": 723.8762321132508,
+   "open_h_per_yr": 25.153867206120243,
+   "ch4_kg_per_yr": 317.749466096332,
+   "P_at_least_one_per_yr": 0.999555746760587,
+   "chatter_cycles_per_yr": 3471.2336744445934,
+   "pv_stuck_overpressure_per_yr": 0.009486070920374356,
+   "pv_fouled_overpressure_per_yr": 0.06,
+   "reseat_fail_per_yr": 0.0,
+   "reseat_leak_m3_per_yr": 0.0
+  }
+ }
+}

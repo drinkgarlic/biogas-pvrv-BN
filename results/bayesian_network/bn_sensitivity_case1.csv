@@ -1,0 +1,9 @@
+parameter,n_low,n_high,v_low,v_high
+flare failure on demand 0.01 / 0.10,2.641,14.353,304.792,1610.295
+downstream stop frequency 6 / 24 per year,7.763,8.014,875.036,904.975
+foaming 1 / 3 per year,7.576,8.116,853.703,916.328
+probability that foam fouls the PVRV 0.03 / 0.3,7.726,7.888,871.099,889.886
+operator response: always daytime / always night,3.950,11.548,379.695,1366.215
+8-h response share 0 (alarm trusted) / doubled,1.490,12.930,77.220,1533.726
+vent valve stuck 0.02 / 0.5 per year,7.844,7.858,884.998,885.102
+stop duration: shorter / longer,7.798,7.900,876.478,901.399
